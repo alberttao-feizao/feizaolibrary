@@ -1,0 +1,48 @@
+{
+  "owner": "阿遥",
+  "call": "阿遥",
+  "pronoun": "她",
+  "vault_name": "阿遥的私人书库",
+  "identity": "阿遥（虚构示例人物），交互设计硕士二年级，在一家软件公司做产品设计实习，准备秋招，想往 AI 产品设计方向走。",
+  "life_stage": "硕士在读 · 实习中 · 准备秋招",
+  "modules": ["experience", "resume", "certs", "portfolio", "jobhunt", "study"],
+  "custom_names": {},
+  "custom_modules": [
+    {
+      "key": "旅行档案",
+      "name": "旅行档案",
+      "purpose": "行程单、签证材料、旅行攻略",
+      "not_for": "日常照片（放日记照片或生活）",
+      "intake": "是旅行行程、签证、攻略吗？",
+      "keywords": "旅行、签证、机票、攻略",
+      "private": false
+    }
+  ],
+  "third_parties": [
+    {
+      "name": "许嘉树",
+      "relation": "大学同学",
+      "scope": "留学申请代办：文书、网申记录、材料包",
+      "subdirs": ["申请材料", "文书", "过程记录"]
+    }
+  ],
+  "sensitive_mode": "central",
+  "id_docs": true,
+  "photos": {"enabled": true, "inbox": "~/Pictures/日记照片收件箱", "since": ""},
+  "psych": {"start_now": false},
+  "hard_rules": [
+    "回答先给结论，再展开理由",
+    "改任何文件前先给方案，确认后再动；需要问的问题集中到最后一次问",
+    "不用感叹号和「加油」「你真棒」这类空话"
+  ],
+  "collab_prefs": [
+    "喜欢先看全貌、再看细节",
+    "情绪低落时希望先被分析，再被给空间",
+    "交付物要能直接用，不要半成品"
+  ],
+  "confidential_work": "实习公司的内部数据、客户资料、未公开的设计稿",
+  "diary": {"time": "22:00", "purge_days": 30, "batch_max": 7},
+  "distill": {"min_pending": 5, "max_days": 7, "batch_max": 14},
+  "automations": {"weekly_day": "SU", "weekly_time": "21:00", "monthly_day": 1, "monthly_time": "10:00"},
+  "asr_fixes": {"苏洁": "苏姐", "徐家树": "许嘉树"}
+}

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="feizaolibrary — 适配 Obsidian 的 AI native 脑库">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#110B20"/>
+      <stop offset="1" stop-color="#1A1333"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#4F8CFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <circle cx="1010" cy="150" r="250" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1200" height="3" fill="url(#accent)"/>
+
+  <text x="72" y="92" font-family="'SF Mono','JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" letter-spacing="3.2" fill="#9C86D9">AGENT SKILL · OBSIDIAN · v2.0.0</text>
+  <text x="72" y="158" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="-1.4" fill="#FFFFFF">feizaolibrary</text>
+  <text x="72" y="200" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="21" fill="#B3A8D1">每天说几句话，剩下的交给你的 AI 脑库。</text>
+
+  <g font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12.5" fill="#CBC1E6">
+    <rect x="72" y="226" width="84" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="114" y="245" text-anchor="middle">AI 日记</text>
+    <rect x="166" y="226" width="84" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="208" y="245" text-anchor="middle">个人画像</text>
+    <rect x="260" y="226" width="84" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="302" y="245" text-anchor="middle">心理测评</text>
+    <rect x="354" y="226" width="72" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="390" y="245" text-anchor="middle">自进化</text>
+    <rect x="436" y="226" width="96" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="484" y="245" text-anchor="middle">任何工作协同</text>
+  </g>
+
+  <!-- 右侧：知识图谱 / knowledge graph -->
+  <g transform="translate(1010,150)" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.5">
+    <line x1="0" y1="0" x2="-110" y2="-62"/>
+    <line x1="0" y1="0" x2="104" y2="-70"/>
+    <line x1="0" y1="0" x2="-96" y2="74"/>
+    <line x1="0" y1="0" x2="118" y2="58"/>
+    <line x1="0" y1="0" x2="6" y2="-112"/>
+    <line x1="-110" y1="-62" x2="6" y2="-112"/>
+    <line x1="104" y1="-70" x2="118" y2="58"/>
+    <line x1="-96" y1="74" x2="20" y2="110"/>
+    <line x1="118" y1="58" x2="20" y2="110"/>
+  </g>
+  <g transform="translate(1010,150)" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12" fill="#E7E0FA" text-anchor="middle">
+    <circle cx="0" cy="0" r="26" fill="#8B5CF6"/>
+    <text x="0" y="5" font-size="14" font-weight="700" fill="#FFFFFF">我</text>
+    <circle cx="-110" cy="-62" r="8" fill="#B79CFF"/><text x="-110" y="-76">日记</text>
+    <circle cx="104" cy="-70" r="8" fill="#7FB0FF"/><text x="104" y="-84">档案</text>
+    <circle cx="-96" cy="74" r="8" fill="#7FE3A8"/><text x="-96" y="100">人物</text>
+    <circle cx="118" cy="58" r="8" fill="#FFC86B"/><text x="118" y="84">画像</text>
+    <circle cx="6" cy="-112" r="6" fill="#FFFFFF" fill-opacity="0.7"/><text x="6" y="-124">资料</text>
+    <circle cx="20" cy="110" r="6" fill="#FFFFFF" fill-opacity="0.7"/><text x="20" y="134">测评</text>
+  </g>
+
+  <text x="72" y="284" font-family="'SF Mono','JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="1" fill="#5E4F86">PRIVATE LIBRARY · PERSONAL PROFILE · AI DIARY · RUNS LOCALLY</text>
+</svg>

@@ -1,0 +1,39 @@
+# ============================================================
+#  个人书库与配置草稿 —— 含个人信息，绝不入库
+#  Personal vaults and config drafts — personal data, never commit
+# ============================================================
+*的私人书库/
+*私人书库*/
+vault_config.json
+vault_config_draft.json
+*_config.json
+!assets/example_config.json
+日记运行状态.json
+日记照片状态.json
+迁移台账_*.csv
+文件总台账.csv
+.obsidian/
+
+# ============================================================
+#  Python
+# ============================================================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+*.zip
+
+# ============================================================
+#  编辑器与系统 / Editors & OS
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp

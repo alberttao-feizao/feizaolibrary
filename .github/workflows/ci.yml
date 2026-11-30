@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: 编译、建库与隐私校验 / Compile, build & privacy check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 编译脚本 / Compile scripts
+        run: python -m py_compile scripts/*.py
+
+      - name: 用虚构配置完整建库 / Build a vault from the fictional config
+        run: |
+          python scripts/init_vault.py --config assets/example_config.json --root /tmp/fz-test
+          python "/tmp/fz-test/00_索引导航/系统运行手册/工具/vault_tool.py" check | tee check.log
+          grep -q "没有断链" check.log
+
+      - name: 模板占位符全部替换 / No leftover placeholders
+        run: |
+          if grep -rlE '\{\{[A-Z_]+(:[^}]*)?\}\}|<!--IF:|<!--ENDIF:' /tmp/fz-test; then
+            echo "::error::生成的库里还有未替换的占位符 / leftover placeholders in the generated vault"
+            exit 1
+          fi
+
+      - name: 拦截个人数据入库 / Guard against committed personal data
+        run: |
+          fail=0
+          tracked=$(git ls-files)
+          if printf '%s\n' "$tracked" | grep -E '(私人书库/|日记运行状态\.json|日记照片状态\.json|vault_config\.json|vault_config_draft\.json|^\.obsidian/)'; then
+            echo "::error::检测到个人书库或运行数据被提交 / personal vault or run data is tracked"
+            fail=1
+          fi
+          exit $fail
